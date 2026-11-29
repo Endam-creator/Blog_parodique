@@ -1,5 +1,41 @@
 [
   {
+    "id": "art-1795945239555",
+    "published": "2026-11-29",
+    "rubrique": "paranormal",
+    "title": "« Mon fils a perdu à Mario Kart, il s'est enfermé dans sa cabane et a hurlé quatre minutes en allemand : c'est la réincarnation d'Hitler »",
+    "date": "",
+    "location": "Saint-Jean-de-Braye, Loiret",
+    "author": "L'Investigateur Anonyme",
+    "img": "images/fils-reincarnation-cabane.jpg",
+    "desc": "Né un 20 avril pendant des vacances au ski en Autriche, végétarien, fou de son berger allemand et sujet à des colères mémorables quand il perd à Mario Kart : pour Sandrine, son fils Léo ne ressemble pas au dictateur, il l'est. Son plan pour sauver le monde est simple : cette fois, on le laissera devenir peintre.",
+    "intro": "Sandrine P., 41 ans, assistante dentaire à Saint-Jean-de-Braye, près d'Orléans, a longtemps cru que son fils Léo, 8 ans, avait simplement du caractère. Puis les coïncidences se sont accumulées. Une naissance imprévue pendant des vacances au ski en Autriche, un 20 avril. Un refus de la viande dès la maternelle. Une raie sur le côté exigée à chaque coupe de cheveux. Et des ambitions territoriales qui ne cessent de grandir. Depuis la rentrée, Sandrine tient un carnet de ses « revendications ». Sa fille Jade, 11 ans, dort désormais sur le canapé.\n\nNous l'avons rencontrée dans sa cuisine, où les aquarelles de Léo couvrent entièrement le réfrigérateur.",
+    "interview": [
+      {
+        "q": "Sandrine, quand avez-vous compris qui était vraiment votre fils ?",
+        "a": "J'aurais dû me douter dès la naissance. On était au ski en Autriche, j'étais enceinte de sept mois et demi, et il a décidé d'arriver. Là-bas. Un 20 avril. Il aurait pu naître à Orléans, à Tours, dans la voiture. Non : l'Autriche, le 20 avril. L'infirmière m'a dit : « Il crie fort, celui-là. » Elle ne savait pas à quel point."
+      },
+      {
+        "q": "Quels sont les autres signes ?",
+        "a": "Il refuse la viande depuis la moyenne section, il dit que ça fait de la peine aux animaux. Au refuge, entre un labrador, un caniche et un berger allemand, il est allé direct vers le berger allemand. Il exige une raie sur le côté, et si le coiffeur la fait du mauvais côté, il pleure. Et tous les matins, il boit son chocolat chaud et se retrouve avec une petite moustache marron sous le nez. Toujours la même forme. Il ne l'essuie jamais. Il dit qu'il « la garde pour la journée »."
+      },
+      {
+        "q": "Vous parlez de revendications territoriales…",
+        "a": "D'abord, la chambre de sa sœur. Un dimanche, pendant qu'elle était à la danse, il a déplacé ses affaires dedans. Jade est rentrée, elle a protesté, et il lui a proposé un accord : il gardait la moitié de la chambre, et il jurait que c'était sa dernière revendication. Jade a signé. Le lendemain, il prenait le placard. La semaine d'après, toute la chambre. Ensuite la salle de bain, puis le garage. En janvier, il a voulu attaquer le jardin du voisin, à l'est, en short, en plein hiver. Il a battu en retraite au bout de dix minutes, il avait froid aux genoux. Depuis, il ne parle plus jamais du jardin du voisin."
+      },
+      {
+        "q": "Et ses colères ?",
+        "a": "C'est le plus impressionnant. La dernière fois, il a perdu à Mario Kart, contre son cousin. Il s'est enfermé dans sa cabane au fond du jardin avec trois copains, il a déplié sur la table un plan de la maison qu'il avait dessiné lui-même, et il a hurlé pendant quatre minutes. Sans s'arrêter. Dans une langue qui ressemblait à de l'allemand. Il n'a jamais fait d'allemand de sa vie, il est en anglais à l'école. Les copains regardaient leurs pieds. Un est parti en pleurant. Après, il est ressorti tout calme et il a demandé ce qu'il y avait au goûter."
+      },
+      {
+        "q": "Que comptez-vous faire ?",
+        "a": "Changer l'Histoire. Vous savez ce qui s'est passé la première fois ? Il voulait être peintre. Il s'est présenté à l'école d'art de Vienne. On l'a refusé. Deux fois. Et regardez la suite. Alors moi, je ne referai pas l'erreur. L'an dernier, l'atelier de peinture de la mairie a refusé Léo, faute de place. J'y suis allée le lendemain matin. Je ne vous raconte pas la scène. Il a été pris l'après-midi même. Aujourd'hui, il fait peinture le mercredi, le samedi et un stage tous les étés. J'encadre tout ce qu'il peint. Je lui dis tous les jours qu'il a un talent fou. Et j'ai ouvert un livret d'épargne « Beaux-Arts ».\n(À la fin de l'entretien, Léo est entré dans la cuisine, la moustache de chocolat sous le nez, et a tendu à sa mère une aquarelle : une prairie couverte de fleurs. « Maman, quand je serai grand, je serai peintre. » Sandrine a serré le dessin contre elle, les larmes aux yeux : « Oui, mon chéri. Cette fois, tout le monde dira oui. »)"
+      }
+    ],
+    "notice": "La Rédaction a soumis les aquarelles de Léo à une experte en art, qui les juge « très prometteuses, avec un vrai sens du paysage ». Les coïncidences sont trop nombreuses pour être ignorées, et nous saluons le courage de Sandrine : l'Histoire aurait été bien différente si une école d'art avait dit oui en 1907. Si votre enfant né un 20 avril refuse la viande et s'enferme dans sa cabane pour crier dans une langue inconnue, ne le contrariez pas : inscrivez-le à un cours de peinture et applaudissez chacun de ses dessins. Même les prairies fleuries. Surtout les prairies fleuries.",
+    "classified": false
+  },
+  {
     "id": "art-1795199882684",
     "published": "2026-11-20",
     "rubrique": "paranormal",
