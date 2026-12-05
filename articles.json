@@ -1,5 +1,41 @@
 [
   {
+    "id": "art-1796465182995",
+    "published": "2026-12-05",
+    "rubrique": "paranormal",
+    "title": "« Cette année, la dinde de Noël, c'est moi »",
+    "date": "",
+    "location": "Obernai, Bas-Rhin",
+    "author": "L'Investigateur Anonyme",
+    "img": "images/belle-mere-cocotte.jpg",
+    "desc": "Trois parts de kouglof au goûter, une deuxième assiette de baeckeoffe imposée et des « tu es à croquer » chuchotés à table : pour Frédéric, 46 ans, sa belle-mère ne le nourrit pas, elle l'engraisse. Depuis qu'elle l'a mesuré avec un mètre de couturière et qu'elle a commandé une cocotte de 40 litres, il en est sûr : il est le plat principal du réveillon.",
+    "intro": "En Alsace, on ne plaisante pas avec la table. Choucroute, baeckeoffe, kouglof, bredele : une belle-mère alsacienne qui reçoit, c'est un engagement. Frédéric K., 46 ans, technicien chez un fabricant de chaudières à Obernai, l'a appris à ses dépens. Depuis son mariage avec Céline, en 2023, il a pris 14 kilos. Au début, il a cru que c'était la cuisine. Puis il a remarqué les regards de sa belle-mère, Marie-Odile, 71 ans, pendant qu'il mange. Les compliments sur ses « bonnes joues ». Et cette phrase, répétée à chaque repas : « Mange, il faut que tu sois prêt pour Noël. » Depuis, Frédéric note tout dans un carnet, et il ne quitte plus jamais la pièce si elle y reste seule avec un couteau.\n\nNous l'avons rencontré dans sa voiture, garée à cent mètres de la maison de sa belle-mère, qu'il refuse désormais d'approcher seul.",
+    "interview": [
+      {
+        "q": "Frédéric, quand avez-vous commencé à avoir des soupçons ?",
+        "a": "Au premier repas de famille. Elle m'a servi trois fois le baeckeoffe. Trois fois ! J'ai dit « merci, j'ai plus faim », elle m'a répondu : « Si, si, tu es trop maigre, il faut te remplumer. » Remplumer. On dit ça d'un poulet. Et ça n'a jamais arrêté depuis. Le dimanche, choucroute. Au goûter, kouglof. Quand je pars, elle me donne un sac de bredele « pour la route ». Trois ans de ce régime. Elle me prépare, je vous dis. Comme on prépare une oie."
+      },
+      {
+        "q": "Quels sont les autres indices ?",
+        "a": "Elle me pince les joues en disant « qu'il est appétissant, ce garçon ». Elle dit de mon fils de deux ans qu'il est « à croquer », et de moi que je suis « bien en chair ». Et en octobre, elle m'a mesuré. Avec son mètre de couturière. Le tour de taille, la longueur des bras, la carrure. Sans explication. Elle a tout noté dans un petit carnet. Et vous savez ce qu'elle a dit en rangeant le mètre ? « Ça devrait rentrer. »"
+      },
+      {
+        "q": "Rentrer où ?",
+        "a": "Dans la cocotte. La semaine dernière, en passant devant chez elle, j'ai vu le livreur décharger un carton énorme. Je suis entré pour voir. Une cocotte en fonte de 40 litres. Quarante litres ! On était quatre à Noël l'an dernier. Elle m'a vu la regarder, elle a souri et elle a dit : « C'est pour le grand repas du 24. Il y aura un plat spécial. » Elle a ri. Moi pas."
+      },
+      {
+        "q": "Avez-vous des preuves écrites ?",
+        "a": "Son livre de recettes. Je l'ai feuilleté pendant qu'elle était au jardin. Il y a une page cornée, avec une recette entourée au stylo rouge : « Le gros gibier du réveillon, pour 40 personnes ». Avec une note dans la marge, de sa main : « Demander à Céline s'il aime le raifort. » Le raifort ! Ils veulent savoir avec quoi me servir."
+      },
+      {
+        "q": "Comment vous protégez-vous ?",
+        "a": "J'ai commencé un régime en cachette. Je jette les bredele dans une poubelle de l'autoroute. Je fais semblant de reprendre du baeckeoffe, mais je glisse la moitié au chien. Il a pris six kilos, le pauvre. Et pour le réveillon, j'ai prévu de dire que j'ai une gastro. J'en ai parlé à Céline. Elle a ri et elle m'a dit d'arrêter les films d'horreur. Évidemment. C'est sa mère. Elle est peut-être dans le coup.\n(Avant de partir, Frédéric a reçu un SMS de sa belle-mère, qu'il nous a lu à voix basse : « Frédéric, ne prévois rien le 24, on t'attend à 19 h. Surtout, ne mange pas avant. » Il a démarré la voiture sans dire un mot. Par la fenêtre, nous avons aperçu, dans le jardin de Marie-Odile, une banderole à moitié dépliée qui séchait sur le fil à linge : « JOYEUX 50 ANS FRÉD ».)"
+      }
+    ],
+    "notice": "La Rédaction a vérifié : une cocotte de 40 litres peut accueillir un homme adulte de corpulence moyenne, à condition de plier les genoux. Les indices réunis par Frédéric sont accablants, et la consigne « ne mange pas avant » ne laisse guère de doute. Si votre belle-mère vous ressert trois fois, vous mesure sans raison et s'intéresse à vos goûts en matière de raifort, ne vous rendez à aucun repas de fin d'année sans être accompagné. Et méfiez-vous des banderoles : il y a des fêtes dont on ne revient pas.",
+    "classified": false
+  },
+  {
     "id": "art-1795945239555",
     "published": "2026-11-29",
     "rubrique": "paranormal",
