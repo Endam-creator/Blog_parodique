@@ -7,7 +7,7 @@
   "author": "L'Investigateur Anonyme",
   "img": "images/feu.jpg",
   "desc": "Les feux de forêt ne seraient pas dus au climat, mais seraient allumés volontairement par les géants de la Tech.",
-  "intro": "Suite à la parution de notre enquête sur la combustion des \"pins parasols à carte mère\" dans le bassin d'Arcachon, notre standard téléphonique a littéralement explosé. Parmi les nombreux appels, celui de Loïc T., 41 ans, technicien fibre optique et lanceur d'alerte, nous a particulièrement interpellés. Selon lui, notre précédent témoin n'a vu que la partie émergée du complot. Les incendies ne sont pas dus à des batteries qui surchauffent : ce sont des opérations immobilières clandestines et volontaires, orchestrées par les géants de la Tech pour héberger les immenses cerveaux de l'Intelligence Artificielle (IA).\nNous avons retranscrit son appel, passé depuis une cabine téléphonique sécurisée et tapissée de papier aluminium au cœur d'une forêt domaniale.",
+  "intro": "Après notre enquête sur les « pins parasols à carte mère » du bassin d'Arcachon, nous avons reçu quarante-deux appels. Celui de Loïc T., 41 ans, technicien fibre optique, contredisait notre témoin. Pour lui, les batteries des faux arbres n'y sont pour rien : les forêts sont brûlées exprès, pour libérer du terrain où construire les centres de données de l'intelligence artificielle.\n\nNous avons retranscrit son appel, passé depuis une cabine téléphonique tapissée de papier aluminium, au milieu d'une forêt domaniale.",
   "interview": [
     {
       "q": "Loïc, vous avez lu notre article sur les arbres artificiels qui prennent feu. Vous affirmez que notre témoin précédent se trompe de complot ?",
@@ -34,7 +34,7 @@
       "a": "Je monte un collectif. Résistance analogique. On va semer des vieilles disquettes dans les clairières pour brouiller leurs capteurs, et balancer de la pâte thermique premier prix sur les chantiers. Ça les ralentira. On est déjà quatre. Enfin, trois, mon beau-frère hésite. Et si vous avez plus de nouvelles de moi, c'est qu'un drone m'aura localisé. Ou que j'ai plus de pièces pour la cabine. Allô ? Allô ? (Tonalité.)\n(La communication a été coupée à cet instant. Loïc nous a rappelés vingt minutes plus tard pour préciser qu'il avait « juste plus de monnaie ».)"
     }
   ],
-  "notice": "Si, lors de votre prochaine balade en lisière d'une zone incendiée, vous apercevez un immense hangar sans fenêtres pousser miraculeusement sous les cendres, ou si une souche calcinée vous demande de valider un Captcha pour prouver que vous n'êtes pas un robot avant de ramasser un champignon, gardez votre calme. Inutile d'attaquer les câbles apparents avec un opinel ou de menacer les écureuils de piratage informatique. Rebroussez chemin discrètement, videz le cache de votre navigateur, et laissez l'intelligence artificielle s'étendre en paix.",
+  "notice": "La Rédaction a cherché « Sylvi-Compute SAS » au registre du commerce. Aucun résultat, ce qui ne nous rassure pas. Si vous voyez un hangar sans fenêtres apparaître sur une zone brûlée, notez l'adresse et prévenez-nous. Et si une souche calcinée vous demande de prouver que vous n'êtes pas un robot avant de ramasser un champignon, ne répondez pas.",
   "classified": true,
   "rubrique": "technologies"
 }

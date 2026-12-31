@@ -6,8 +6,8 @@
   "location": "La Teste-de-Buch, Gironde",
   "author": "L'Investigateur Anonyme",
   "img": "images/foret.jpg",
-  "desc": "Jean-Yves B., un \"sylviculteur alternatif\" de la Teste-de-Buch, affirme que les feux de forêt ne sont pas causés par le réchauffement climatique, mais par un complot technologique",
-  "intro": "Pour la France entière, la multiplication spectaculaire des feux de forêt est la conséquence tragique de la sécheresse et des vagues de chaleur. Mais pour Jean-Yves B., 54 ans, ancien paysagiste et \"sylviculteur alternatif\" du bassin d'Arcachon, la version des climatologues n'est qu'un immense écran de fumée (littéralement) destiné à masquer le plus grand scandale technologique du siècle. Selon lui, les forêts ne brûlent pas à cause de la météo : elles s'auto-combustent parce que les arbres ont été secrètement remplacés par des antennes relais défectueuses.\n\nNous l'avons rencontré dans sa caravane, au milieu de ses détecteurs de champs électromagnétiques, alors qu'il analysait des morceaux d'écorce fondue à la loupe.",
+  "desc": "Pour Jean-Yves B., « sylviculteur alternatif » à La Teste-de-Buch, les pins des Landes ont été remplacés par des antennes relais déguisées. Et ce sont leurs batteries qui prennent feu.",
+  "intro": "Pour la France entière, la multiplication spectaculaire des feux de forêt est la conséquence tragique de la sécheresse et des vagues de chaleur. Mais pour Jean-Yves B., 54 ans, ancien paysagiste et \"sylviculteur alternatif\" du bassin d'Arcachon, les climatologues se trompent de coupable. Selon lui, les forêts ne brûlent pas à cause de la météo : elles s'auto-combustent parce que les arbres ont été secrètement remplacés par des antennes relais défectueuses.\n\nNous l'avons rencontré dans sa caravane, au milieu de ses détecteurs de champs électromagnétiques, alors qu'il analysait des morceaux d'écorce fondue à la loupe.",
   "interview": [
     {
       "q": "Jean-Yves, les images des forêts en feu sont terribles, mais tout le monde s'accorde à dire que c'est lié au climat. Qu'est-ce qui vous fait dire qu'il s'agit d'un complot technologique ?",
@@ -30,7 +30,7 @@
       "a": "Je veux pas empêcher les gens d'avoir du réseau au camping, hein, s'ils veulent regarder leurs vidéos en pleine nature, grand bien leur fasse. Mais qu'ils sachent. La forêt, c'est plus ce que c'était. Si votre chien refuse de lever la patte contre un arbre, posez-vous des questions : il sent l'électricité statique. (Il nous montre un nichoir recouvert de papier alu.) Et moi en attendant, je fabrique des nichoirs anti-ondes pour les mésanges. J'en ai vendu trois. Enfin, donné. Mais trois.\n(En nous raccompagnant, Jean-Yves a soudain levé la main : « Chut. Vous entendez ? » Nous n'entendions rien. « Voilà. Ils ont coupé le son. »)"
     }
   ],
-  "notice": "Si vous vous promenez en forêt cet été et que vous remarquez qu'un sanglier semble chercher un réseau Wi-Fi avec son groin, ou qu'un arbre émet une douce sonnerie de notification, ne paniquez pas. Inutile de brancher votre smartphone sur les racines ou de jeter un seau d'eau déminéralisée sur les branches. Éloignez-vous discrètement, mettez votre téléphone en mode avion, et laissez la sylviculture 2.0 brûler en paix.",
+  "notice": "La Rédaction a collé l'oreille contre douze pins parasols du bassin d'Arcachon. Trois émettaient un léger bourdonnement. Si un arbre fait entendre une sonnerie de notification pendant votre promenade, mettez votre téléphone en mode avion et éloignez-vous sans courir. Et ne le branchez sous aucun prétexte sur les racines.",
   "classified": true,
   "rubrique": "technologies"
 }
