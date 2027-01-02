@@ -1,5 +1,41 @@
 [
   {
+    "id": "art-1798881619119",
+    "published": "2027-01-02",
+    "rubrique": "science",
+    "title": "« Onze ans que ma belle-sœur a la fève : j'ai passé la galette aux rayons X »",
+    "date": "",
+    "location": "Châteauroux, Indre",
+    "author": "L'Investigateur Anonyme",
+    "img": "images/galette-rayons-x.jpg",
+    "desc": "Depuis 2016, c'est toujours Nathalie qui trouve la fève, et toujours Laurent, son beau-frère, qui n'a rien. Comptable, il a fait le calcul : une chance sur 48 millions. Pour lui, la galette est truquée, et il compte bien le prouver dimanche devant toute la famille.",
+    "intro": "Chaque année, début janvier, les Français mangent des dizaines de millions de galettes des rois. La règle ne change pas : on coupe la galette, le plus jeune se glisse sous la table et désigne, sans voir, qui reçoit chaque part. Celui qui trouve la fève devient roi. Laurent G., 52 ans, comptable à Châteauroux, ne l'a jamais été. Sa belle-sœur Nathalie, elle, a la fève depuis onze ans sans interruption. Laurent a tout noté dans un tableau Excel, année par année, avec le nombre de convives. Dimanche, au déjeuner de famille, il compte confronter tout le monde aux chiffres.\n\nNous l'avons rencontré dans son bureau, où la couronne en carton de 2016 est punaisée au mur. C'est la seule qu'il ait gardée. Elle appartenait à Nathalie.",
+    "interview": [
+      {
+        "q": "Laurent, comment avez-vous commencé à avoir des doutes ?",
+        "a": "En 2018. La troisième fois de suite. Je me suis dit : elle a de la chance. La quatrième, j'ai commencé à noter. À la sixième, j'ai ouvert un fichier. On est en moyenne onze à table. Une chance sur onze chaque année, onze années d'affilée : je vous laisse faire le calcul. Moi je l'ai fait. Une chance sur 48 millions. Vous avez plus de chances de gagner au Loto. Et elle ne joue pas au Loto. Elle n'en a pas besoin."
+      },
+      {
+        "q": "Comment la galette pourrait-elle être truquée ?",
+        "a": "C'est toujours elle qui l'achète. Toujours à la même boulangerie, rue Grande. Toujours la frangipane, jamais la brioche. Et chaque année, c'est elle qui coupe. Elle dit qu'elle a « le coup de main ». Le coup de main, oui. Je l'ai regardée l'an dernier : elle passe la lame, elle s'arrête une demi-seconde, elle repart. Une demi-seconde. C'est là qu'elle sent la fève. Elle coupe autour."
+      },
+      {
+        "q": "Pourtant, c'est l'enfant sous la table qui distribue les parts…",
+        "a": "Justement. Sous la table, c'est son neveu. Le petit Timéo, 8 ans. Il est sous la table depuis qu'il sait parler. Et vous savez ce que je trouve suspect ? Il ne se trompe jamais. « Celle-là, pour qui ? » Tatie Nathalie. Du premier coup, sans hésiter. Un enfant normal, il dit « papa », « maman », il dit son propre nom. Lui, il dit tatie Nathalie. Avec une voix très calme. Presque professionnelle."
+      },
+      {
+        "q": "Avez-vous tenté de déjouer le système ?",
+        "a": "Trois fois. En 2021, j'ai acheté ma propre galette, dans une autre boulangerie. Nathalie a eu la fève. Dans ma galette. En 2023, j'ai exigé de couper moi-même. Nathalie a eu la fève. Et l'an dernier, j'ai passé la galette aux rayons X, à la clinique d'un ami vétérinaire. On voyait la fève, nette, dans la part en haut à gauche. J'ai tout préparé pour que cette part me revienne. Timéo, sous la table, a dit : « Tatie Nathalie. » On a vérifié : c'était bien la part en haut à gauche."
+      },
+      {
+        "q": "Quel est votre plan pour dimanche ?",
+        "a": "J'imprime mon tableau en couleur, avec le graphique, et je le distribue à tout le monde avant le dessert. Ensuite, je propose un tirage au sort officiel, avec un huissier. J'en ai appelé un. Il n'est pas disponible le dimanche. Alors je demanderai à ma femme de filmer. Et je mettrai quelqu'un d'autre sous la table. Moi, s'il le faut.\n(En partant, nous avons croisé Timéo dans l'escalier de l'immeuble. Il portait un sachet de la boulangerie de la rue Grande, rempli de bonbons. Quand nous lui avons demandé d'où il venait, il a répondu : « C'est tatie Nathalie. Elle m'en offre chaque année, début janvier. » Puis il a ajouté, l'air grave : « Mais faut pas le dire à tonton Laurent. »)"
+      }
+    ],
+    "notice": "La Rédaction a refait le calcul de Laurent : à onze convives, avoir la fève onze années de suite, c'est environ une chance sur 285 milliards. Son fichier Excel est donc beaucoup trop prudent. Ce dimanche, avant de partager la galette, demandez qui l'a achetée, qui la coupe et qui se glisse sous la table, et vérifiez que ces trois personnes ne s'entendent pas trop bien. Et fouillez les poches de l'enfant avant qu'il descende.",
+    "classified": false
+  },
+  {
     "id": "art-1798281236577",
     "published": "2026-12-26",
     "rubrique": "paranormal",
